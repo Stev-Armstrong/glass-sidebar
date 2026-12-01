@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Glass Sidebar | Armstrong Concept</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<main class="stage">
+  <div class="scenery" aria-hidden="true"><div class="arch"></div><div class="sun"></div><div class="plinth"></div><div class="vase"></div></div>
+  <header class="intro"><p>ARMSTRONG CONCEPT</p><h1>Glass <br>Sidebar</h1><span>Interactive workspace demo</span></header>
+  <aside class="glass" aria-label="Workspace sidebar">
+    <button class="toggle" type="button" aria-expanded="false" aria-controls="sidebar-content" aria-label="Expand sidebar">›</button>
+    <div id="sidebar-content">
+      <div class="brand"><span class="icon amber" aria-hidden="true">A</span><div class="label"><strong>Armstrong</strong><small>Studio workspace</small></div></div>
+      <button class="search-launch icon" type="button" aria-label="Search workspace" data-tip="Search">⌕</button>
+      <label class="search-field"><span aria-hidden="true">⌕</span><input type="search" placeholder="Search workspace" aria-label="Search workspace" autocomplete="off"><kbd> / </kbd></label>
+      <nav aria-label="Workspace">
+        <p class="section label">Favorites</p>
+        <button class="item" data-view="Home" data-tip="Home" aria-label="Home" aria-current="page"><span class="icon amber" aria-hidden="true">⌂</span><span class="label">Home</span></button>
+        <button class="item" data-view="Inbox" data-tip="Inbox · 12 unread" aria-label="Inbox, 12 unread"><span class="icon blue" aria-hidden="true">✉</span><span class="label">Inbox</span><span class="badge" aria-hidden="true">12</span></button>
+        <button class="item" data-view="Calendar" data-tip="Calendar" aria-label="Calendar"><span class="icon date" aria-hidden="true"><small>SUN</small>8</span><span class="label">Calendar</span></button>
+        <button class="item" data-view="Messages" data-tip="Messages · 3 unread" aria-label="Messages, 3 unread"><span class="icon green" aria-hidden="true">●</span><span class="label">Messages</span><span class="badge" aria-hidden="true">3</span></button>
+        <p class="section label">Workspace</p>
+        <div class="project-group">
+          <button class="item projects" type="button" aria-label="Projects" aria-controls="project-list" aria-expanded="false"><span class="icon violet" aria-hidden="true">◈</span><span class="label">Projects</span><span class="label chevron" aria-hidden="true">⌄</span></button>
+          <div class="flyout" id="project-list" hidden>
+            <button data-view="Website redesign"><span class="dot amber"></span>Website redesign</button>
+            <button data-view="Mobile app"><span class="dot green"></span>Mobile app</button>
+            <button data-view="Brand kit"><span class="dot violet"></span>Brand kit</button>
+          </div>
+        </div>
+        <button class="item" data-view="Analytics" data-tip="Analytics" aria-label="Analytics"><span class="icon teal" aria-hidden="true">▥</span><span class="label">Analytics</span></button>
+        <p class="empty label" hidden>No matching items</p>
+      </nav>
+      <div class="utilities">
+        <div class="player">
+          <button class="icon record" type="button" aria-label="Play ambient audio" aria-pressed="false" data-tip="Ambient audio">▶</button>
+          <div class="label"><strong>Morning Light</strong><small class="player-state">Ambient audio</small></div>
+        </div>
+        <button class="item theme" type="button" role="switch" aria-checked="false" aria-label="Night mode" data-tip="Night mode"><span class="icon blue" aria-hidden="true">☾</span><span class="label">Night mode</span><span class="switch label" aria-hidden="true"></span></button>
+        <div class="profile"><span class="icon avatar" aria-hidden="true">AC</span><div class="label"><strong>Armstrong Concept</strong><small>Studio workspace</small></div></div>
+      </div>
+    </div>
+  </aside>
+  <section class="selection" aria-live="polite"><small>WORKSPACE</small><h2>Home</h2></section>
+</main>
+</body>
+</html>
